@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# secrets (database password etc.)
+.env
+.env.local
+
+# build output
+.next/
+out/
+
+# OS / editor
+.DS_Store
+
+# files generated for AI coding tools (not part of the project)
+AGENTS.md
+CLAUDE.md
+.claude/
